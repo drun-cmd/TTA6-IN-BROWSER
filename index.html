@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Video</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: black;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    video {
+      width: 100%;
+      max-width: 960px;
+      max-height: calc(100vh - 40px);
+      object-fit: contain;
+      background: black;
+    }
+  </style>
+</head>
+
+<body>
+  <video autoplay muted loop playsinline>
+    <source src="TikTok_7709468730471894285.mp4" type="video/mp4">
+    Твой браузер не поддерживает видео.
+  </video>
+</body>
+</html>
